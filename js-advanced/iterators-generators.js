@@ -7,7 +7,7 @@
  * Creates a custom iterable numeric range adhering to the ECMAScript Iteration Protocol.
  *
  * Time Complexity: O((end - start) / step)
- * Space Complexity: O(1) — generates values on demand instead of allocating an array
+ * Space Complexity: O(1) - generates values on demand instead of allocating an array
  *
  * @param {number} start
  * @param {number} end

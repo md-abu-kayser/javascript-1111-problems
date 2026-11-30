@@ -305,6 +305,13 @@ Contributions should improve the repository's technical or educational value.
 | [JavaScript.info](https://javascript.info/)                               | Structured JavaScript learning  |
 | [V8 Documentation](https://v8.dev/docs)                                   | JavaScript engine concepts      |
 
+### Run Automated Tests
+
+Execute the native Node.js test suite from the repository root:
+
+```bash
+node --test
+
 ## License
 
 This project is licensed under the [MIT License](./LICENSE).

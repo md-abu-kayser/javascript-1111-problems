@@ -1,4 +1,4 @@
-# JavaScript — 1111+ Problems Solved
+# JavaScript - 1111+ Problems Solved
 
 <p align="center">
   <strong>Practical JavaScript Exercises, Language Fundamentals & Advanced Engineering Concepts</strong>
@@ -333,3 +333,5 @@ This project is licensed under the [MIT License](./LICENSE).
 <p align="center">
   <strong>Understand deeply. Solve thoughtfully. Write better JavaScript.</strong>
 </p>
+
+---

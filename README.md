@@ -193,7 +193,7 @@ Important considerations:
 - Runtime environment.
 - Benchmark methodology.
 
-Example:
+**Example:**
 
 ```text
 Linear Search       O(n)
@@ -241,7 +241,7 @@ node async-await.js
 
 Replace the example filenames with files available in the respective directories.
 
-## Testing Philosophy
+### Testing Philosophy
 
 Solutions should be verified against expected behavior.
 
@@ -333,5 +333,3 @@ This project is licensed under the [MIT License](./LICENSE).
 <p align="center">
   <strong>Understand deeply. Solve thoughtfully. Write better JavaScript.</strong>
 </p>
-
----
